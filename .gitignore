@@ -1,0 +1,11 @@
+# data (download from Kaggle, see README)
+*.csv
+!paper05_results/tables/*.csv
+
+# outputs and caches
+paper05_results/cache/
+paper05_results_quick/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
