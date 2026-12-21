@@ -1,0 +1,6 @@
+Final model: Random Forest - Class weighting
+F1-optimal threshold: 0.54
+Cost-based threshold (5:1): 0.38
+Friedman chi2 = 390.1223, p = 4.9557e-71
+SHAP computed: True
+Runtime (min): 4.9
