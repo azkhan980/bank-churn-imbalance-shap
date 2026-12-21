@@ -1,0 +1,8 @@
+Feature,Synthetic rows,Non-integer values (%),Non-binary values (%)
+Tenure,4740,90.78,
+NumOfProducts,4740,45.93,
+HasCrCard,4740,,42.34
+IsActiveMember,4740,,47.51
+Geography_Germany,4740,,31.29
+Geography_Spain,4740,,29.28
+Gender_Male,4740,,50.0

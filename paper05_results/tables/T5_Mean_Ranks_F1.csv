@@ -1,0 +1,21 @@
+Config,Mean rank (F1)
+Random Forest - Class weighting,1.72
+XGBoost - Class weighting,4.76
+XGBoost - SMOTE,4.8
+Random Forest - SMOTE-NC,5.0
+XGBoost - SMOTE-NC,5.2
+Random Forest - SMOTE,7.0
+SVM - Class weighting,7.12
+SVM - SMOTE-NC,7.6
+XGBoost - Baseline,8.2
+SVM - SMOTE,9.08
+Random Forest - Baseline,10.04
+Decision Tree - SMOTE,10.48
+Decision Tree - SMOTE-NC,11.92
+Decision Tree - Class weighting,14.0
+SVM - Baseline,14.36
+Decision Tree - Baseline,14.92
+Logistic Regression - SMOTE,17.2
+Logistic Regression - Class weighting,18.0
+Logistic Regression - SMOTE-NC,18.6
+Logistic Regression - Baseline,20.0
